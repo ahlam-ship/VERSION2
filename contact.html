@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+<div class="logo">LOVING HOMES</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<!-- زر تغيير اللغة -->
+<button class="lang-btn" onclick="toggleLanguage()">🌍</button>
+
+<nav id="navLinks">
+<a href="index.html" data-en="Home" data-zh="首页">Home</a>
+<a href="about.html" data-en="About" data-zh="关于">About</a>
+<a href="services.html" data-en="Services" data-zh="服务">Services</a>
+<a href="products.html" data-en="Products" data-zh="产品">Products</a>
+<a href="packages.html" data-en="Packages" data-zh="套餐">Packages</a>
+<a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+</nav>
+
+</header>
+
+
+<main class="section">
+
+<h2 data-en="Contact Us" data-zh="联系我们">
+Contact Us
+</h2>
+
+<button
+data-en="🔊 Play"
+data-zh="🔊 播放"
+onclick="speakEnglish(document.querySelector('.section').innerText)">
+🔊 Play
+</button>
+
+<button
+data-en="🔍 Zoom In"
+data-zh="🔍 放大"
+onclick="zoomIn()">
+🔍 Zoom In
+</button>
+
+<button
+data-en="🔎 Zoom Out"
+data-zh="🔎 缩小"
+onclick="zoomOut()">
+🔎 Zoom Out
+</button>
+
+
+<div class="contact-info">
+
+<p>
+<span data-en="Email:" data-zh="电子邮件:">Email:</span>
+<a href="mailto:info@lovinghomes.com">info@lovinghomes.com</a>
+</p>
+
+<p>
+<span data-en="Phone:" data-zh="电话:">Phone:</span>
+<a href="tel:+962782451520">+962 782451520</a>
+</p>
+
+</div>
+
+
+<div class="contact-form">
+
+<h3
+data-en="Send us your inquiry or issue"
+data-zh="向我们发送您的咨询或问题">
+Send us your inquiry or issue
+</h3>
+
+<form id="contactForm" onsubmit="submitForm(event)">
+
+<input type="text"
+name="name"
+placeholder="Your Name"
+data-en-placeholder="Your Name"
+data-zh-placeholder="您的姓名"
+required>
+
+<input type="email"
+name="email"
+placeholder="Your Email"
+data-en-placeholder="Your Email"
+data-zh-placeholder="您的邮箱"
+required>
+
+<textarea
+name="message"
+rows="5"
+placeholder="Your Message"
+data-en-placeholder="Your Message"
+data-zh-placeholder="您的留言"
+required></textarea>
+
+<button type="submit"
+data-en="Send"
+data-zh="发送">
+Send
+</button>
+
+</form>
+
+</div>
+
+</main>
+
+
+<a href="javascript:void(0)" class="whatsapp-float" onclick="openWhatsAppChat()">💬 WhatsApp</a>
+
+
+<footer>
+
+<div
+data-en="© 2026 LOVING HOMES Hotels"
+data-zh="© 2026 LOVING HOMES 狗狗酒店">
+© 2026 LOVING HOMES Hotels
+</div>
+
+<div>📞 +967 782451520</div>
+
+<div
+data-en="📍 Hong Kong, China"
+data-zh="📍 中国香港">
+📍 Hong Kong, China
+</div>
+
+</footer>
+
+</body>
+</html>

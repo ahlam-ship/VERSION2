@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About LOVING HOMES</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+<div class="logo">LOVING HOMES</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<!-- زر اللغة -->
+<button class="lang-btn" onclick="toggleLanguage()">🌍</button>
+
+<nav id="navLinks">
+<a href="index.html" data-en="Home" data-zh="首页">Home</a>
+<a href="about.html" data-en="About" data-zh="关于">About</a>
+<a href="services.html" data-en="Services" data-zh="服务">Services</a>
+<a href="products.html" data-en="Products" data-zh="产品">Products</a>
+<a href="packages.html" data-en="Packages" data-zh="套餐">Packages</a>
+<a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+</nav>
+</header>
+
+
+<div class="about-container">
+
+<h1 data-en="About Loving Homes" data-zh="关于 Loving Homes">
+About Loving Homes
+</h1>
+
+<div class="about-content">
+
+<div class="about-text">
+
+<p id="aboutText"
+data-en="Loving Homes is a premium dog hotel located in Hong Kong offering full care services from pick-up to drop-off."
+data-zh="Loving Homes 是位于香港的高端狗狗酒店，提供从接送到送回家的完整护理服务。">
+
+Loving Homes is a premium dog hotel located in Hong Kong offering full care services from pick-up to drop-off.
+
+</p>
+
+<p
+data-en="We provide a safe and comfortable environment where dogs can play, relax and enjoy their stay while their owners are away."
+data-zh="我们提供一个安全舒适的环境，让狗狗在主人外出时可以玩耍、放松并享受它们的住宿。">
+
+We provide a safe and comfortable environment where dogs can play, relax and enjoy their stay while their owners are away.
+
+</p>
+
+<p
+data-en="Our services include daily walks, activities, grooming and regular updates for pet owners."
+data-zh="我们的服务包括每日散步、活动、美容护理以及为宠物主人提供定期更新。">
+
+Our services include daily walks, activities, grooming and regular updates for pet owners.
+
+</p>
+
+<button 
+data-en="🔊 Play"
+data-zh="🔊 播放"
+onclick="speakEnglish(aboutText.innerText)">
+🔊 Play
+</button>
+
+<button 
+data-en="🔍 Zoom In"
+data-zh="🔍 放大"
+onclick="zoomIn()">
+🔍 Zoom In
+</button>
+
+<button 
+data-en="🔎 Zoom Out"
+data-zh="🔎 缩小"
+onclick="zoomOut()">
+🔎 Zoom Out
+</button>
+</div>
+
+
+<div class="about-images">
+
+<img src="r2.jpg">
+<img src="r6.jpg">
+<img src="dogs.jpg">
+<img src="R.jpg">
+<img src="r3.jpg">
+<img src="dogparksafety.jpg">
+
+</div>
+
+</div>
+
+</div>
+
+
+<footer>
+
+<div 
+data-en="© 2026 LOVING HOMES Hotels"
+data-zh="© 2026 LOVING HOMES 狗狗酒店">
+© 2026 LOVING HOMES Hotels
+</div>
+
+<div>📞 +967 782451520</div>
+
+<div 
+data-en="📍 Hong Kong, China"
+data-zh="📍 中国香港">
+📍 Hong Kong, China
+</div>
+
+</footer>
+
+</body>
+</html>

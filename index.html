@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOVING HOMES</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="logo.png" alt="Loving Homes Logo">
+</div>
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<!-- زر تغيير اللغة -->
+<button class="lang-btn" onclick="toggleLanguage()">🌍</button>
+
+<nav id="navLinks">
+<a href="index.html" data-en="Home" data-zh="首页">Home</a>
+<a href="about.html" data-en="About" data-zh="关于">About</a>
+<a href="services.html" data-en="Services" data-zh="服务">Services</a>
+<a href="products.html" data-en="Products" data-zh="产品">Products</a>
+<a href="packages.html" data-en="Packages" data-zh="套餐">Packages</a>
+<a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+</nav>
+</header>
+
+<h1 class="fancy-text" data-en="Loving Homes" data-zh="宠爱之家">Loving Homes</h1>
+
+<div class="text-container">
+ <p id="homeText" class="normal-text" 
+    data-en="We offer a premium, safe, and nurturing environment where your cherished dogs receive personalized care, endless attention, and a true sense of home, ensuring their happiness and well-being while you are away."
+    data-zh="我们提供高品质、安全和充满关爱的环境，让您的爱犬获得个性化护理、无限关注和家的温暖，确保它们在您不在时的幸福与健康。">
+    We offer a premium, safe, and nurturing environment where your cherished dogs receive personalized care, endless attention, and a true sense of home, ensuring their happiness and well-being while you are away.
+  </p>
+  
+  <div class="text-buttons">
+    <button data-en="🔊 Play" data-zh="🔊 播放" onclick="speakEnglish(homeText.innerText)">🔊 Play</button>
+    <button data-en="🔍 Zoom In" data-zh="🔍 放大" onclick="zoomIn()">🔍 Zoom In</button>
+    <button data-en="🔎 Zoom Out" data-zh="🔎 缩小" onclick="zoomOut()">🔎 Zoom Out</button>
+  </div>
+</div>
+
+<div class="image-row">
+  <img src="dog1.avif" alt="Dog 1">
+  <img src="dog2.jpg" alt="Dog 2">
+  <img src="dog.jpg" alt="Dog 3">
+  <img src="dog4.jpg" alt="Dog 4">
+</div>
+
+<footer>
+<div data-en="© 2026 LOVING HOMES Hotels" data-zh="© 2026 宠爱之家狗狗酒店">© 2026 LOVING HOMES Hotels</div>
+<div>📞 +967 782451520</div>
+<div data-en="📍 Hong Kong, China" data-zh="📍 中国香港">📍 Hong Kong, China</div>
+</footer>
+
+</body>
+</html>

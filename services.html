@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services - LOVING HOMES</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo" data-en="Our Services" data-zh="我们的服务">Our Services</div>
+    <button class="lang-btn" onclick="toggleLanguage()">🌍</button>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  <nav id="navLinks">
+    <a href="index.html" data-en="Home" data-zh="首页">Home</a>
+    <a href="about.html" data-en="About" data-zh="关于我们">About</a>
+    <a href="services.html" data-en="Services" data-zh="服务">Services</a>
+    <a href="products.html" data-en="Products" data-zh="产品">products</a>
+    <a href="packages.html" data-en="Packages" data-zh="套餐">Packages</a>
+    <a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h2 class="page-title" data-en="Luxury Services for Your Dogs" data-zh="为您的狗提供豪华服务">Luxury Services for Your Dogs</h2>
+
+  <div class="text-buttons">
+    <button onclick="speakEnglish(document.querySelector('.page-title').innerText)" data-en="Play" data-zh="播放">🔊 Play</button>
+    <button onclick="zoomIn()" data-en="Zoom In" data-zh="放大">🔍 Zoom In</button>
+    <button onclick="zoomOut()" data-en="Zoom Out" data-zh="缩小">🔎 Zoom Out</button>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-item">
+      <img src="pickup.jpg" alt="Delivery Service">
+      <h3 data-en="Delivery Service" data-zh="送货服务">Delivery Service</h3>
+    </div>
+
+    <div class="service-item">
+      <img src="shaving.jpg" alt="Grooming & Spa">
+      <h3 data-en="Grooming & Spa" data-zh="美容与水疗">Grooming & Spa</h3>
+    </div>
+
+    <div class="service-item">
+      <img src="sick.jpg" alt="Veterinary Services">
+      <h3 data-en="Veterinary Services" data-zh="兽医服务">Veterinary Services</h3>
+    </div>
+
+    <div class="service-item">
+      <img src="walking.jpg" alt="Safe Outdoor Pastures">
+      <h3 data-en="Safe Outdoor Pastures" data-zh="安全的户外牧场">Safe Outdoor Pastures</h3>
+    </div>
+
+    <div class="service-item">
+      <img src="roomm.jpg" alt="Heated & Cooled Rooms">
+      <h3 data-en="Heated & Cooled Rooms" data-zh="加热与冷却房间">Heated & Cooled Rooms</h3>
+    </div>
+
+    <div class="service-item other-facilities" onclick="showOtherFacilities()">
+      <img src="service.jpg" alt="Other Facilities">
+      <h3 data-en="Other Facilities" data-zh="其他设施">Other Facilities</h3>
+      <p class="click-hint" data-en="click here for more info" data-zh="点击此处查看更多信息">click here to more info</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <span data-en="© 2026 LOVING HOMES Hotels" data-zh="© 2026 爱之家酒店">© 2026 LOVING HOMES Hotels</span>
+  <div>📞 +967 782451520</div>
+  <div data-en="📍 Hong Kong, china" data-zh="📍 中国香港">📍  Hong Kong, china</div>
+</footer>
+
+</body>
+</html>

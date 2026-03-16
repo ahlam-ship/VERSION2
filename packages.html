@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Packages - Loving Homes</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+
+<div class="logo">LOVING HOMES</div>
+
+<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+<!-- زر تغيير اللغة -->
+
+<nav id="navLinks">
+<a href="index.html" data-en="Home" data-zh="首页">Home</a>
+<a href="about.html" data-en="About" data-zh="关于">About</a>
+<a href="services.html" data-en="Services" data-zh="服务">Services</a>
+<a href="products.html" data-en="Products" data-zh="产品">Products</a>
+<a href="packages.html" data-en="Packages" data-zh="套餐">Packages</a>
+<a href="contact.html" data-en="Contact" data-zh="联系我们">Contact</a>
+</nav>
+<button class="help-btn" onclick="showPackageAdvice()" data-en="help" data-zh="帮助">help</button>
+
+</header>
+
+<main class="section">
+<h1 class="page-title" data-en="Our Packages" data-zh="我们的套餐">Our Packages</h1>
+  <button class="lang-btn" onclick="toggleLanguage()">🌍</button>
+
+<div class="tools-buttons">
+<button onclick="speakEnglish(document.querySelector('.section').innerText)" data-en="🔊 Play" data-zh="🔊 播放">🔊 Play</button>
+<button onclick="zoomIn()" data-en="🔍 Zoom In" data-zh="🔍 放大">🔍 Zoom In</button>
+<button onclick="zoomOut()" data-en="🔎 Zoom Out" data-zh="🔎 缩小">🔎 Zoom Out</button>
+</div>
+
+<div class="packages-layout">
+
+<!-- Classic Package -->
+<div class="package-row">
+  <div class="package classic">
+    <h2 data-en="Classic Package" data-zh="经典套餐">Classic Package</h2>
+    <ul>
+      <li data-en="Walks: 3 times daily" data-zh="遛狗：每天3次">Walks: 3 times daily</li>
+      <li data-en="3 activities daily" data-zh="每日3项活动">3 activities daily</li>
+      <li data-en="Indoor play kennel" data-zh="室内游乐区">Indoor play kennel</li>
+      <li data-en="Relaxation area" data-zh="休息区">Relaxation area</li>
+      <li data-en="Grooming and cleaning session" data-zh="美容与清洁">Grooming and cleaning session</li>
+    </ul>
+  </div>
+  <div class="package-text" data-en="Best for calm or small dogs who enjoy simple daily care." data-zh="适合安静或小型犬，喜欢简单日常护理。">
+    Best for calm or small dogs who enjoy simple daily care.
+  </div>
+</div>
+
+<!-- Advanced Package -->
+<div class="package-row">
+  <div class="package advanced">
+    <h2 data-en="Advanced Package" data-zh="高级套餐">Advanced Package</h2>
+    <ul>
+      <li data-en="Walks: 2 times daily" data-zh="遛狗：每天2次">Walks: 2 times daily</li>
+      <li data-en="Outdoor play area" data-zh="户外游乐区">Outdoor play area</li>
+      <li data-en="Agility track" data-zh="敏捷训练场">Agility track</li>
+      <li data-en="Sand digging area" data-zh="沙地挖掘区">Sand digging area</li>
+      <li data-en="Daily photo updates" data-zh="每日照片更新">Daily photo updates</li>
+    </ul>
+  </div>
+  <div class="package-text" data-en="Ideal for active dogs who love outdoor play and movement." data-zh="适合喜欢户外活动的活跃犬。">
+    Ideal for active dogs who love outdoor play and movement.
+  </div>
+</div>
+
+<!-- Premium Package -->
+<div class="package-row">
+  <div class="package premium">
+    <h2 data-en="Premium Package" data-zh="豪华套餐">Premium Package</h2>
+    <ul>
+      <li data-en="Walks: 4 times daily" data-zh="遛狗：每天4次">Walks: 4 times daily</li>
+      <li data-en="4 activities daily" data-zh="每日4项活动">4 activities daily</li>
+      <li data-en="Indoor and outdoor kennel" data-zh="室内外游乐区">Indoor and outdoor kennel</li>
+      <li data-en="Personal grooming and cleaning session" data-zh="个性化美容与清洁">Personal grooming and cleaning session</li>
+      <li data-en="Daily photo and video updates" data-zh="每日照片和视频更新">Daily photo and video updates</li>
+      <li data-en="Special rewards as agreed with the owner" data-zh="特别奖励（与主人商议）">Special rewards as agreed with the owner</li>
+    </ul>
+    <p class="highlight" data-en="This is the premium package" data-zh="这是豪华套餐">This is the premium package</p>
+  </div>
+  <div class="package-text" data-en="Perfect for dogs that need full attention and luxury care." data-zh="适合需要全方位关注和豪华护理的犬只。">
+    Perfect for dogs that need full attention and luxury care.
+  </div>
+</div>
+
+</div>
+
+<div class="packages-note-box" data-en="Custom packages are available for long stays or for dogs with additional requirements. Clients should contact the company to arrange any customized packages." data-zh="长期住宿或有额外需求的犬只可定制套餐。客户请联系公司安排。">
+Custom packages are available for long stays or for dogs with additional requirements. Clients should contact the company to arrange any customized packages.
+</div>
+
+</main>
+
+<script>
+function showPackageAdvice() {
+alert(
+"Package Advice:\n\n" +
+"• For small or calm dogs, the Classic Package is suitable.\n" +
+"• For active dogs who enjoy outdoor activities, the Advanced Package is ideal.\n" +
+"• For dogs that need full attention, extra activities, and premium care, choose the Premium Package."
+);
+}
+</script>
+
+<footer>
+<div data-en="© 2026 LOVING HOMES Hotels" data-zh="© 2026 宠爱之家狗狗酒店">© 2026 LOVING HOMES Hotels</div>
+<div>📞 +967 782451520</div>
+<div data-en="📍 Hong Kong, China" data-zh="📍 中国香港">📍 Hong Kong, China</div>
+</footer>
+
+</body>
+</html>
